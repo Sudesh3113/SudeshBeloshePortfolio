@@ -5,13 +5,10 @@ import {
   ArrowUpRight,
   Braces,
   CircuitBoard,
-  Code2,
   Container as BoxContainer,
   Cpu,
   Database,
   FileCode2,
-  GitBranch,
-  Globe,
   Layers,
   Lock,
   Radio,
@@ -52,13 +49,6 @@ const STACK_CATEGORIES: StackCategory[] = [
     shortLabel: 'Languages',
     items: [
       {
-        name: 'JavaScript',
-        subtitle: 'ESNext',
-        icon: Braces,
-        contextNote: 'Core language across full-stack web apps and legacy platform modernization.',
-        matchKeys: ['JavaScript', 'Node.js', 'Express', 'React'],
-      },
-      {
         name: 'TypeScript',
         subtitle: 'Strict Types',
         icon: FileCode2,
@@ -66,50 +56,36 @@ const STACK_CATEGORIES: StackCategory[] = [
         matchKeys: ['TypeScript', '.ts', '.tsx'],
       },
       {
-        name: 'Java',
-        subtitle: 'Core OOP',
-        icon: Code2,
-        contextNote: 'Object-oriented design, data structures, and academic systems foundations.',
-        matchKeys: ['Java'],
-      },
-      {
-        name: 'C++',
-        subtitle: 'Algorithms',
-        icon: Terminal,
-        contextNote: 'Algorithmic problem solving, memory concepts, and competitive foundations.',
-        matchKeys: ['C++'],
+        name: 'JavaScript',
+        subtitle: 'ESNext',
+        icon: Braces,
+        contextNote: 'Core language across full-stack web apps and legacy platform modernization.',
+        matchKeys: ['JavaScript', 'Node.js', 'Express', 'React'],
       },
       {
         name: 'Python',
-        subtitle: 'Automation',
+        subtitle: 'Automation & AI',
         icon: Terminal,
         contextNote: 'Scripting, automation pipelines, and intelligent document extraction concepts.',
         matchKeys: ['Python', '.py'],
-      },
-      {
-        name: 'PHP',
-        subtitle: 'Backend Scripts',
-        icon: Server,
-        contextNote: 'Maintained and modernized legacy e-commerce backend workflows.',
-        matchKeys: ['PHP'],
       },
       {
         name: 'SQL',
         subtitle: 'Relational Queries',
         icon: Database,
         contextNote: 'Schema design, relational modeling, and query optimization for production DBs.',
-        matchKeys: ['SQL', 'PostgreSQL', 'MySQL'],
+        matchKeys: ['SQL', 'PostgreSQL'],
       },
     ],
   },
   {
     index: '02',
-    label: 'FRAMEWORKS & DEVELOPMENT',
+    label: 'FRAMEWORKS & APIS',
     shortLabel: 'Frameworks',
     items: [
       {
         name: 'React',
-        subtitle: 'UI Components',
+        subtitle: 'UI & State',
         icon: Layers,
         contextNote: 'Production SPAs, reusable component systems, and Redux Toolkit state.',
         matchKeys: ['React', 'Redux'],
@@ -123,28 +99,14 @@ const STACK_CATEGORIES: StackCategory[] = [
       },
       {
         name: 'Express.js',
-        subtitle: 'Middleware & Routing',
+        subtitle: 'REST & Middleware',
         icon: Workflow,
         contextNote: 'RESTful routing, auth middleware, and payment webhook handlers.',
         matchKeys: ['Express'],
       },
       {
-        name: 'HTML',
-        subtitle: 'Semantic DOM',
-        icon: Globe,
-        contextNote: 'Accessible semantic markup and SEO-structured web interfaces.',
-        matchKeys: ['HTML'],
-      },
-      {
-        name: 'CSS',
-        subtitle: 'Modern Styling',
-        icon: Layers,
-        contextNote: 'Responsive grid/flex layouts, Tailwind systems, and GPU-friendly motion.',
-        matchKeys: ['CSS'],
-      },
-      {
         name: 'REST APIs',
-        subtitle: 'API Contracts',
+        subtitle: 'API Architecture',
         icon: Webhook,
         contextNote: 'Structured endpoint design, validation, and third-party gateway integrations.',
         matchKeys: ['REST APIs', 'Razorpay'],
@@ -153,16 +115,9 @@ const STACK_CATEGORIES: StackCategory[] = [
   },
   {
     index: '03',
-    label: 'DATABASES & TOOLS',
-    shortLabel: 'Databases & Tools',
+    label: 'DATABASES & INFRA',
+    shortLabel: 'Databases & Infra',
     items: [
-      {
-        name: 'MongoDB',
-        subtitle: 'Document Store',
-        icon: Database,
-        contextNote: 'Flexible document schemas for product catalogs and application data.',
-        matchKeys: ['MongoDB'],
-      },
       {
         name: 'PostgreSQL',
         subtitle: 'Relational ACID',
@@ -171,32 +126,11 @@ const STACK_CATEGORIES: StackCategory[] = [
         matchKeys: ['PostgreSQL'],
       },
       {
-        name: 'MySQL',
-        subtitle: 'Relational DB',
+        name: 'MongoDB',
+        subtitle: 'Document Store',
         icon: Database,
-        contextNote: 'Relational database administration and legacy e-commerce data migrations.',
-        matchKeys: ['MySQL'],
-      },
-      {
-        name: 'Docker',
-        subtitle: 'Containerization',
-        icon: BoxContainer,
-        contextNote: 'Reproducible local development and containerized service environments.',
-        matchKeys: ['Docker'],
-      },
-      {
-        name: 'Git',
-        subtitle: 'Version Control',
-        icon: GitBranch,
-        contextNote: 'Branching workflows, clean commit history, and collaborative code reviews.',
-        matchKeys: ['Git'],
-      },
-      {
-        name: 'GitHub',
-        subtitle: 'CI/CD & Workflows',
-        icon: Workflow,
-        contextNote: 'Repository hosting, automated GitHub Actions builds, and Pages deployments.',
-        matchKeys: ['GitHub'],
+        contextNote: 'Flexible document schemas for product catalogs and application data.',
+        matchKeys: ['MongoDB'],
       },
       {
         name: 'Keycloak',
@@ -206,43 +140,43 @@ const STACK_CATEGORIES: StackCategory[] = [
         matchKeys: ['Keycloak'],
       },
       {
-        name: 'Postman',
-        subtitle: 'API Testing',
-        icon: Webhook,
-        contextNote: 'Endpoint verification, auth token debugging, and API contract collections.',
-        matchKeys: ['Postman'],
+        name: 'Docker',
+        subtitle: 'Containerization',
+        icon: BoxContainer,
+        contextNote: 'Reproducible local development and containerized service environments.',
+        matchKeys: ['Docker'],
       },
     ],
   },
   {
     index: '04',
-    label: 'EMBEDDED & IOT INTERESTS',
+    label: 'EMBEDDED & IOT',
     shortLabel: 'Embedded & IoT',
     items: [
       {
-        name: 'Arduino',
-        subtitle: 'Microcontroller Prototyping',
-        icon: CircuitBoard,
-        contextNote: 'Hardware I/O experiments, sensor interfacing, and embedded C/C++ sketches.',
-        matchKeys: ['Arduino'],
-      },
-      {
         name: 'ESP32',
-        subtitle: 'Wi-Fi / Bluetooth IoT',
+        subtitle: 'Wi-Fi / BLE IoT',
         icon: Wifi,
         contextNote: 'Connected wireless telemetry nodes and dual-core microcontroller builds.',
         matchKeys: ['ESP32'],
       },
       {
         name: 'Raspberry Pi',
-        subtitle: 'Embedded Linux & Edge',
+        subtitle: 'Embedded Linux',
         icon: Cpu,
         contextNote: 'Edge computing nodes, local Linux services, and hardware-software bridges.',
         matchKeys: ['Raspberry Pi'],
       },
       {
+        name: 'Arduino',
+        subtitle: 'Microcontrollers',
+        icon: CircuitBoard,
+        contextNote: 'Hardware I/O experiments, sensor interfacing, and embedded C/C++ sketches.',
+        matchKeys: ['Arduino'],
+      },
+      {
         name: 'NodeMCU',
-        subtitle: 'ESP8266 Sensor Nodes',
+        subtitle: 'ESP8266 Nodes',
         icon: Radio,
         contextNote: 'Lightweight Wi-Fi sensor prototyping and HTTP/MQTT data relays.',
         matchKeys: ['NodeMCU'],
@@ -292,12 +226,10 @@ const tileVariants = {
 function StackTile({
   item,
   isSelected,
-  inProduction,
   onSelect,
 }: {
   item: StackItem
   isSelected: boolean
-  inProduction: boolean
   onSelect: () => void
 }) {
   const Icon = item.icon
@@ -334,11 +266,8 @@ function StackTile({
           className={`w-1.5 h-1.5 rounded-full transition-all duration-300 ${
             isSelected
               ? 'bg-text-primary scale-125 shadow-[0_0_10px_rgba(245,245,245,0.6)]'
-              : inProduction
-                ? 'bg-text-secondary/70 group-hover:bg-text-primary'
-                : 'bg-border-hover group-hover:bg-text-muted'
+              : 'bg-border-hover group-hover:bg-text-secondary'
           }`}
-          title={inProduction ? 'Used in production' : 'Stack item'}
           aria-hidden="true"
         />
       </div>
@@ -406,18 +335,14 @@ function StackCategoryGroup({
         }}
         className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3"
       >
-        {category.items.map(item => {
-          const { inProduction } = getItemTelemetry(item)
-          return (
-            <StackTile
-              key={item.name}
-              item={item}
-              isSelected={selectedName === item.name}
-              inProduction={inProduction}
-              onSelect={() => onSelectItem(item, category.label)}
-            />
-          )
-        })}
+        {category.items.map(item => (
+          <StackTile
+            key={item.name}
+            item={item}
+            isSelected={selectedName === item.name}
+            onSelect={() => onSelectItem(item, category.label)}
+          />
+        ))}
       </m.div>
     </m.div>
   )
