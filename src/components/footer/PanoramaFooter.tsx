@@ -47,37 +47,23 @@ export function PanoramaFooter() {
         </div>
 
         {/* Panoramic Editorial Crowd Illustration */}
-        <div className="w-full relative overflow-hidden flex justify-center items-end h-[340px] sm:h-[440px] md:h-[520px] lg:h-[600px]">
-          {/* Scrolling track: 4 copies (2 sets) for seamless infinite loop */}
+        <div className="w-full relative overflow-hidden flex justify-center items-end h-[300px] sm:h-[440px] md:h-[520px] lg:h-[600px]">
+          {/* Two copies keep the loop seamless without creating an oversized mobile track */}
           <div
-            className="flex h-full animate-panorama select-none pointer-events-none"
+            className="panorama-track flex h-full animate-panorama select-none pointer-events-none"
             style={{ width: 'max-content', willChange: 'transform' }}
           >
             <img
               src={panoramaImg}
               alt="Editorial architectural and crowd panorama illustration"
-              className="h-full w-auto shrink-0 object-contain filter grayscale contrast-125"
+              className="h-full w-auto shrink-0 object-contain grayscale mix-blend-multiply"
               draggable={false}
             />
             <img
               src={panoramaImg}
               alt=""
               aria-hidden="true"
-              className="h-full w-auto shrink-0 object-contain filter grayscale contrast-125"
-              draggable={false}
-            />
-            <img
-              src={panoramaImg}
-              alt=""
-              aria-hidden="true"
-              className="h-full w-auto shrink-0 object-contain filter grayscale contrast-125"
-              draggable={false}
-            />
-            <img
-              src={panoramaImg}
-              alt=""
-              aria-hidden="true"
-              className="h-full w-auto shrink-0 object-contain filter grayscale contrast-125"
+              className="h-full w-auto shrink-0 object-contain grayscale mix-blend-multiply"
               draggable={false}
             />
           </div>

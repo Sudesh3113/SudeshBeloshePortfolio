@@ -78,6 +78,17 @@ body {
   animation: panorama var(--panorama-duration) linear infinite;
 }
 
+.panorama-track {
+  backface-visibility: hidden;
+  transform: translateZ(0);
+}
+
+@media (max-width: 640px) {
+  :root {
+    --panorama-duration: 32s;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .animate-panorama {
     animation: none;

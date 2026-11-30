@@ -4,6 +4,7 @@ import { MapPin, ArrowRight } from 'lucide-react'
 import { profile } from '../../data/profile'
 import { SectionTag } from '../layout/SectionHeading'
 import { Container } from '../layout/Container'
+import portraitImage from '../../assets/SudeshBlacknwhite.png'
 
 const CORE_STACK = ['React', 'Node.js', 'TypeScript', 'PostgreSQL', 'Docker']
 
@@ -132,13 +133,12 @@ export function Hero() {
                   />
                 ))}
 
-                {/* Placeholder portrait */}
-                <div className="absolute inset-0 flex flex-col items-center justify-center gap-3">
-                  <div className="w-16 h-16 rounded-full bg-surface-high border border-border-rest group-hover:border-border-hover group-hover:scale-105 transition-all duration-base flex items-center justify-center">
-                    <span className="font-sans font-semibold text-text-muted text-xl">SB</span>
-                  </div>
-                  <span className="label-caps text-text-faint">Photo — Coming Soon</span>
-                </div>
+                <img
+                  src={portraitImage}
+                  alt="Sudesh Beloshe"
+                  className="absolute inset-0 w-full h-full object-cover object-center grayscale contrast-110"
+                  draggable={false}
+                />
 
                 {/* Bottom overlay badge */}
                 <div className="absolute bottom-0 inset-x-0 p-4 bg-gradient-to-t from-surface-low/90 to-transparent">
