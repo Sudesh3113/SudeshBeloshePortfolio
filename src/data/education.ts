@@ -18,7 +18,7 @@ export const educations: Education[] = [
     location: "Navi Mumbai",
     startYear: "2024",
     endYear: "2026",
-    status: "in-progress",
+    status: "completed",
   },
   {
     id: "bsc",
