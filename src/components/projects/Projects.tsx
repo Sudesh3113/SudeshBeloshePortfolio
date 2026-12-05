@@ -3,7 +3,7 @@ import { AnimatePresence, m } from 'framer-motion'
 import { ArrowUpRight, ChevronDown } from 'lucide-react'
 import { GitHubIcon } from '../ui/BrandIcons'
 import { Container } from '../layout/Container'
-import { SectionTag } from '../layout/SectionHeading'
+import { SectionHeading, SectionTag } from '../layout/SectionHeading'
 import { projects, type Project } from '../../data/projects'
 import { profile } from '../../data/profile'
 
@@ -208,9 +208,12 @@ export function Projects() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.2 }}
           transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
-          className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-12"
+          className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12"
         >
-          <SectionTag index="03" label="SELECTED WORKS" pulse />
+          <div>
+            <SectionTag index="03" label="SELECTED WORKS" pulse className="mb-4" />
+            <SectionHeading heading="Projects." headingClassName="text-text-primary" />
+          </div>
           <a
             href={profile.github}
             target="_blank"
