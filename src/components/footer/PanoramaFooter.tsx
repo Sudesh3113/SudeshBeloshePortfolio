@@ -56,6 +56,8 @@ export function PanoramaFooter() {
             <img
               src={panoramaImg}
               alt="Editorial architectural and crowd panorama illustration"
+              loading="lazy"
+              decoding="async"
               className="h-full w-auto shrink-0 object-contain grayscale mix-blend-multiply"
               draggable={false}
             />
@@ -63,6 +65,8 @@ export function PanoramaFooter() {
               src={panoramaImg}
               alt=""
               aria-hidden="true"
+              loading="lazy"
+              decoding="async"
               className="h-full w-auto shrink-0 object-contain grayscale mix-blend-multiply"
               draggable={false}
             />

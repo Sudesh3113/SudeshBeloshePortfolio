@@ -136,6 +136,8 @@ export function Hero() {
                 <img
                   src={portraitImage}
                   alt="Sudesh Beloshe"
+                  fetchPriority="high"
+                  decoding="async"
                   className="absolute inset-0 w-full h-full object-cover object-center grayscale contrast-110"
                   draggable={false}
                 />
